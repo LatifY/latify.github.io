@@ -10,7 +10,7 @@ export const OtherProjects = () => {
   return (
     <section className="section-spacing">
       <div className="content-wrapper">
-        <h2 className="text-2xl font-bold mb-6 section-indicator">
+        <h2 className="text-xl font-semibold mb-5">
           Other Projects
         </h2>
 

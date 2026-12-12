@@ -26,6 +26,7 @@ export const ProjectCard = ({ project }: ProjectCardProps) => {
     return date.toLocaleDateString("en-US", {
       year: "numeric",
       month: "short",
+      timeZone: "UTC",
     });
   })();
 
@@ -35,13 +36,13 @@ export const ProjectCard = ({ project }: ProjectCardProps) => {
         <div className="flex gap-4 sm:gap-6">
           {hasImage && (
             <div
-              className="flex-shrink-0 w-20 h-20 sm:w-28 sm:h-28 rounded-lg overflow-hidden glass-card cursor-pointer"
+              className="flex-shrink-0 w-20 h-20 sm:w-28 sm:h-28 rounded-lg overflow-hidden media-frame cursor-pointer"
               onClick={() => setIsOpen(true)}
             >
               <img
                 src={project.images[0]}
                 alt={project.title}
-                className="w-full h-full object-cover transition-transform duration-300 group-hover:scale-105"
+                className="w-full h-full object-cover"
                 onError={(e) => {
                   const target = e.currentTarget;
                   target.style.display = "none";
@@ -50,7 +51,7 @@ export const ProjectCard = ({ project }: ProjectCardProps) => {
                   if (placeholder) placeholder.style.display = "flex";
                 }}
               />
-              <div className="project-placeholder hidden w-full h-full items-center justify-center">
+              <div className="hidden w-full h-full items-center justify-center">
                 <svg
                   className="w-12 h-12 opacity-20"
                   fill="none"
@@ -96,7 +97,7 @@ export const ProjectCard = ({ project }: ProjectCardProps) => {
                     href={link.url}
                     target="_blank"
                     rel="noopener noreferrer"
-                    className="inline-flex items-center gap-1.5 text-gray-800 dark:text-gray-400 underline hover:text-blue-600 dark:hover:text-blue-400 hover:no-underline"
+                    className="inline-flex items-center gap-1.5 text-gray-800 dark:text-gray-400 underline hover:text-gray-900 dark:hover:text-gray-100 hover:no-underline"
                   >
                     <BrandIconImage icon={linkIcon} />
                     {link.type === "github" && "GitHub"}

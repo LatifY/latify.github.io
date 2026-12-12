@@ -25,7 +25,7 @@ export const experience: Experience[] = [
     highlights: [
       'Contributing to CRM product development',
       'Working with the team on ongoing software features and improvements',
-      'Developing a Spring Boot project with Monolith + Onion Arhitecture',
+      'Developing a Spring Boot project with Monolith + Onion Architecture',
       'Working on microservices'
     ]
   },

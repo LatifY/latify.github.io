@@ -11,7 +11,7 @@ export const Achievements = () => {
   return (
     <section id="achievements" className="section-spacing">
       <div className="content-wrapper">
-        <h2 className="text-2xl font-bold mb-6 section-indicator">
+        <h2 className="text-xl font-semibold mb-5">
           Achievements
         </h2>
 
@@ -30,7 +30,7 @@ export const Achievements = () => {
                       href={link.url}
                       target="_blank"
                       rel="noopener noreferrer"
-                      className="inline-flex items-center gap-1.5 text-gray-800 dark:text-gray-400 underline hover:text-blue-600 dark:hover:text-blue-400 hover:no-underline"
+                      className="inline-flex items-center gap-1.5 text-gray-800 dark:text-gray-400 underline hover:text-gray-900 dark:hover:text-gray-100 hover:no-underline"
                     >
                       <BrandIconImage icon={getUrlIcon(link.url)} />
                       {link.label || link.type}
@@ -42,7 +42,8 @@ export const Achievements = () => {
               <p className="text-xs text-gray-500 dark:text-gray-500 mt-2">
                 {new Date(achievement.date).toLocaleDateString('en-US', {
                   year: 'numeric',
-                  month: 'long'
+                  month: 'long',
+                  timeZone: 'UTC'
                 })}
               </p>
             </article>

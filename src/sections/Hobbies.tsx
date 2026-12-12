@@ -16,7 +16,7 @@ const HobbyVideo = ({ video }: { video: HobbyMedia }) => {
 
   return (
     <div style={{ width: `min(100%, ${VIDEO_HEIGHT_REM * aspectRatio}rem)` }}>
-      <div className="rounded-lg overflow-hidden glass-card bg-black" style={{ aspectRatio }}>
+      <div className="rounded-lg overflow-hidden media-frame bg-black" style={{ aspectRatio }}>
         {youtubeId ? (
           <iframe
             src={`https://www.youtube.com/embed/${youtubeId}`}
@@ -69,7 +69,7 @@ export const Hobbies = () => {
   return (
     <section id="hobbies" className="section-spacing">
       <div className="content-wrapper">
-        <h2 className="text-2xl font-bold mb-6 section-indicator">
+        <h2 className="text-xl font-semibold mb-5">
           Hobbies
         </h2>
 
@@ -92,10 +92,10 @@ export const Hobbies = () => {
                   {hobby.photos.map((photo, i) => (
                     <div
                       key={photo.src}
-                      className="group aspect-square rounded-md overflow-hidden glass-card cursor-pointer"
+                      className="group aspect-square rounded-md overflow-hidden media-frame cursor-pointer"
                       onClick={() => openPhoto(hobby.photos!, i)}
                     >
-                      <img src={photo.src} alt={photo.title} loading="lazy" className="w-full h-full object-cover transition-transform duration-300 group-hover:scale-105" />
+                      <img src={photo.src} alt={photo.title} loading="lazy" className="w-full h-full object-cover" />
                     </div>
                   ))}
                 </div>

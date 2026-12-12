@@ -1,5 +1,3 @@
-import { motion } from 'framer-motion';
-
 const LeetCodeLogo = ({ className }: { className?: string }) => (
   <svg viewBox="-4 -1 99 113" className={className} aria-hidden="true">
     <path
@@ -19,20 +17,17 @@ const LeetCodeLogo = ({ className }: { className?: string }) => (
 
 export const LeetCode = () => {
   return (
-    <motion.a
+    <a
       href="https://leetcode.com/u/latify/"
       target="_blank"
       rel="noopener noreferrer"
-      initial={{ opacity: 0, y: 10 }}
-      animate={{ opacity: 1, y: 0 }}
-      transition={{ delay: 0.8 }}
-      className="group mt-4 inline-flex items-center gap-2.5 px-3 py-1.5 rounded-md border border-gray-200 dark:border-gray-800 hover:border-[#FFA116] transition-colors duration-300"
+      className="group mt-5 inline-flex items-center gap-2.5 px-3 py-1.5 rounded-md border border-gray-200 dark:border-gray-800 hover:border-gray-400 dark:hover:border-gray-600 transition-colors"
     >
       <LeetCodeLogo className="w-4 h-4 shrink-0 text-gray-900 dark:text-gray-100" />
       <span className="text-sm font-semibold text-gray-900 dark:text-gray-100">300+ day LeetCode streak</span>
       <span className="hidden sm:inline text-sm text-gray-500 dark:text-gray-400">· solving problems daily</span>
       <svg
-        className="w-3.5 h-3.5 shrink-0 text-gray-400 group-hover:text-[#FFA116] group-hover:translate-x-0.5 transition-all"
+        className="w-3.5 h-3.5 shrink-0 text-gray-400 group-hover:text-gray-700 dark:group-hover:text-gray-200 transition-colors"
         fill="none"
         stroke="currentColor"
         viewBox="0 0 24 24"
@@ -40,6 +35,6 @@ export const LeetCode = () => {
       >
         <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M9 5l7 7-7 7" />
       </svg>
-    </motion.a>
+    </a>
   );
 };
