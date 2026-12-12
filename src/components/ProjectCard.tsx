@@ -108,6 +108,7 @@ export const ProjectCard = ({ project }: ProjectCardProps) => {
                     {link.type === "linkedin" && "LinkedIn"}
                     {link.type === "website" && "Website"}
                     {link.type === "googleplay" && "Google Play"}
+                    {link.type === "appstore" && "App Store"}
                     {link.type === "instagram" && "Instagram"}
                   </a>
                 );

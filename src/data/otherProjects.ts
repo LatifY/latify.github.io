@@ -2,6 +2,18 @@ import { Project } from '../types';
 
 export const otherProjects: Project[] = [
   {
+    id: 'match-3',
+    title: 'Match-3 Puzzle Game',
+    description: 'A match-3 puzzle game in Unity, still in progress. The board model is engine-independent and written in pure C# with NUnit tests, and I benchmark different grid representations.',
+    images: [],
+    links: [
+      { type: 'github', url: 'https://github.com/LatifY/match-3' }
+    ],
+    technologies: ['Unity', 'C#', 'NUnit'],
+    date: 'In Progress',
+    category: 'other'
+  },
+  {
     id: 'opengl-drawing',
     title: 'Drawing Tool with OpenGL in C',
     description: 'A simple and fun drawing tool built with C and OpenGL that uses the GPU to render strokes. Instead of just pixels, lines are drawn using geometry for smooth and fast rendering results.',

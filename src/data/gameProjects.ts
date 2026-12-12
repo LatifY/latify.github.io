@@ -19,6 +19,26 @@ export const gameProjects: Project[] = [
     category: 'game'
   },
   {
+    id: 'pipknot',
+    title: 'Pipknot',
+    description: 'A dice and number puzzle game I made solo in one week for the Official Unity Game Jam 2026. It got an Honorable Mention in the official results, ranked #21 of 892 in Fun and Visual Design and #40 overall. Now out on the App Store!',
+    images: [
+      '/assets/pipknot/gameplay1.jpg',
+      '/assets/pipknot/gameplay2.webp',
+      '/assets/pipknot/store1.webp',
+      '/assets/pipknot/store2.webp',
+      '/assets/pipknot/store3.png',
+      '/assets/pipknot/store4.png',
+    ],
+    links: [
+      { type: 'appstore', url: 'https://apps.apple.com/us/app/pipknot-dice-number-puzzle/id6835040894' },
+      { type: 'itchio', url: 'https://lativegames.itch.io/pipknot' },
+    ],
+    technologies: ['Unity', 'C#', 'DOTween'],
+    date: '2026-11',
+    category: 'game'
+  },
+  {
     id: 'billiardgame',
     title: 'Baulk',
     description: 'This game provides a unique billiards experience but with that chaotic buckshot roulette vibe — high risk, high reward style. Check out Instagram for more gameplay clips and updates!',
@@ -32,7 +52,7 @@ export const gameProjects: Project[] = [
       { type: 'instagram', url: 'https://www.instagram.com/lative.dev/' },
     ],
     technologies: ['Unity', 'C#', 'HLSL', 'DoTween', 'Blender'],
-    date: 'Oct 2025 - Present',
+    date: 'Oct 2025 - Apr 2026',
     category: 'game'
   },
   {
@@ -56,7 +76,7 @@ export const gameProjects: Project[] = [
   {
     id: 'purrandbar',
     title: 'Purr & Bar',
-    description: 'A cute little game I made with a team of two for BGJ26.',
+    description: 'A cozy cafe simulator I made with a team of two for BGJ26, placing 2nd. I programmed the game mechanics and handled the polish.',
     images: [
       '/assets/purrandbar/cover.png',
       '/assets/purrandbar/banner.png',
@@ -68,7 +88,7 @@ export const gameProjects: Project[] = [
       { type: 'itchio', url: 'https://lativegames.itch.io/purr-and-bar' },
     ],
     technologies: ['Unity', 'C#'],
-    date: '',
+    date: '2026-10',
     category: 'game'
   },
   {

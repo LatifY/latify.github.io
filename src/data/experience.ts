@@ -39,7 +39,7 @@ export const experience: Experience[] = [
     description: 'Taught Unity C# to students of different skill levels, helping them understand game development concepts.',
     highlights: [
       'Scripting, game mechanics and problem-solving',
-      'One-on-one remote lessons'
+      'One-on-one remote lessons with 4 students'
     ]
   },
   {
